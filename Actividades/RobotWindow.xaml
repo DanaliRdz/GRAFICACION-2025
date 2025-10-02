@@ -1,0 +1,49 @@
+﻿<Window x:Class="Actividades.RobotWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Actividades"
+        mc:Ignorable="d"
+        Title="RobotWindow" Height="450" Width="800">
+    <Canvas>
+        <!--CUERPO/TORZO-->
+        <Polygon Stroke="Black" Fill="Turquoise" Points="90,150 270,150 235,200 235,255 130,255 130,200"></Polygon>
+        <Ellipse Stroke="Black" Width="10" Height="10" Canvas.Left="140" Canvas.Top="235" Fill="Red" ></Ellipse>
+        <Ellipse Stroke="Black" Width="10" Height="10" Canvas.Left="155" Canvas.Top="235" Fill="Yellow"></Ellipse>
+        <Ellipse Stroke="Black" Width="10" Height="10" Canvas.Left="170" Canvas.Top="235" Fill="Blue"></Ellipse>
+        <Polyline Fill="BlueViolet" Stroke="Black" Points="140,170 220,170 210,225 150,225 140,170" StrokeDashArray="5"></Polyline>
+        <!--BRAZOS-->
+        <Ellipse Fill="Red" Stroke="Black" Width="30" Height="30" Canvas.Left="80" Canvas.Top="150" Panel.ZIndex="-1"></Ellipse>
+        <Ellipse Fill="Red" Stroke="Black" Width="30" Height="30" Canvas.Left="253" Canvas.Top="150" Panel.ZIndex="-1"></Ellipse>
+        <Polyline Stroke="Black" Points="85,175 70,240"></Polyline>
+        <Polyline Stroke="Black" Points="105,175 90,240"></Polyline>
+        <Ellipse Fill="Red" Stroke="Black" Width="30" Height="30" Canvas.Left="65" Canvas.Top="235"></Ellipse>
+        <Polyline Stroke="Black" Points="260,177 275,240"></Polyline>
+        <Polyline Stroke="Black" Points="280,175 295,240"></Polyline>
+        <Ellipse Fill="Red" Stroke="Black" Width="30" Height="30" Canvas.Left="270" Canvas.Top="235"></Ellipse>
+        <!--PIERNAS-->
+        <Ellipse Fill="red" Stroke="Black" Width="30" Height="30" Canvas.Left="135" Canvas.Top="300"></Ellipse>
+        <Polyline Stroke="Black" Points="140,255 140,305"></Polyline>
+        <Polyline Stroke="Black" Points="160,255 160,305"></Polyline>
+        <Polyline Stroke="Black" Points="140,325 140,360"></Polyline>
+        <Polyline Stroke="Black" Points="160,325 160,360"></Polyline>
+        <Rectangle Fill="DarkOrange" Stroke="Black" Width="40" Height="10" Canvas.Left="130" Canvas.Top="360"></Rectangle>
+        <Ellipse Fill="red" Stroke="Black" Width="30" Height="30" Canvas.Left="195" Canvas.Top="300"></Ellipse>
+        <Polyline Stroke="Black" Points="200,255 200,305"></Polyline>
+        <Polyline Stroke="Black" Points="220,255 220,305"></Polyline>
+        <Polyline Stroke="Black" Points="200,325 200,360"></Polyline>
+        <Polyline Stroke="Black" Points="220,325 220,360"></Polyline>
+        <Rectangle Fill="DarkOrange" Stroke="Black" Width="40" Height="10" Canvas.Left="190" Canvas.Top="360"></Rectangle>
+        <!--CABEZA/CUELLO/CARA-->
+        <Polygon Stroke="Black" Fill="DarkTurquoise" Points="130,70 230,70 220,135 135,130"></Polygon>
+        <Polyline Stroke="Black" Points="175,50 175,70"></Polyline>
+        <Polyline Stroke="Black" Points="170,132 170,150"></Polyline>
+        <Polyline Stroke="Black" Points="185,133 185,150"></Polyline>
+        <Rectangle Stroke="Black" Fill="Blue" Width="55" Height="25" Canvas.Left="150" Canvas.Top="85" RadiusX="10" RadiusY="10"></Rectangle>
+        <Ellipse Fill="Aquamarine" Width="15" Height="15" Stroke="Black" Canvas.Left="155" Canvas.Top="90"></Ellipse>
+        <Ellipse Fill="Aquamarine" Width="15" Height="15" Stroke="Black" Canvas.Left="185" Canvas.Top="90"></Ellipse>
+        <Ellipse Stroke="Black" Fill="Yellow" Width="10" Height="10" Canvas.Left="170" Canvas.Top="40"></Ellipse>
+        <Polyline Stroke="Black" StrokeThickness="5" Points="160,120 195,120" StrokeStartLineCap="Round" StrokeEndLineCap="Round" ></Polyline>
+    </Canvas>
+</Window>
